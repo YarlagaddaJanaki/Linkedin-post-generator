@@ -1,4 +1,11 @@
 .env
 __pycache__/
 venv/
+.venv/
 *.pyc
+
+# ChromaDB local database
+chroma_db/
+
+# Local vector storage
+vectorstore/
